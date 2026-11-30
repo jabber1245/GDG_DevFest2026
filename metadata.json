@@ -1,0 +1,6 @@
+{
+  "name": "StrucBench",
+  "description": "Web-based 3D macromolecular visualization, Chimera selection algebra, small molecule docking, and induced-fit conformational prediction platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
